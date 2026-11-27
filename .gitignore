@@ -1,0 +1,7 @@
+.vscode/
+**/.DS_Store
+skybridge/build/
+skybridge/deployment/
+skybridge/sdkconfig
+skybridge/sdkconfig.old
+tools/flash_download_tool_3.9.5/bin/
